@@ -31,11 +31,11 @@ Follow these steps to get your Unich Miner Bot up and running:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/DalleDai/Unich-Miner-Bot.git  
-````
+git clone https://github.com/DalleDaiHQ/Unich-Miner-Bot.git  
+```
 ```bash
 cd Unich-Miner-Bot
-````
+```
 
 ### 2. Install Dependencies
 
@@ -115,7 +115,7 @@ Unich-Miner-Bot/
 
 **Happy Farming!** 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
@@ -138,8 +138,8 @@ Unich-Miner-Bot/
 
 ### 💬 Need Help?
 
-* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDai/Unich-Miner-Bot/issues)
-* 💡 **Channel**: Join [@cryptodai3](https://t.me/cryptodai3)
+* 🐛 **Bug Reports**: [Open a GitHub Issue](https://github.com/DalleDaiHQ/Unich-Miner-Bot/issues)
+* 💡 **Channel**: Join [@dalle_dai](https://t.me/dalle_dai)
 * 🌐 **Community**: Join [YetiDAO Telegram](https://t.me/YetiDAO)
 
 ---
